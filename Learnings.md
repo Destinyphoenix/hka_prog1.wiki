@@ -1,5 +1,5 @@
 # Enums
-# Was
+## Wie
 ```Java
 public enum Suit{  
     CLUBS(1,"Kreuz"), //Kreuz  
@@ -20,7 +20,7 @@ public enum Suit{
 Suit.CLUBS.value;
 Suit.CLUBS.gname;
 ```
-# Wie
+## Was
 - Enums werden immer in Caps geschrieben
 - Enums sind immer final (Konstanten)
 - Es können attribute hinzugefügt werden mithilfe des Konstruktors
