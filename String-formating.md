@@ -1,11 +1,11 @@
-#Definition
+# Definition
 
 `String.format("%...", variable);`
 
 Bei Mehrfachaufrufen ist auch folgendes möglich:
 `String.format("%...%...", variable, variable);`
 
-##Conversions
+## Conversions
 
 `String.format("%...b", variable);`
 Zeigt den boolschen Wert des Arguments an.
